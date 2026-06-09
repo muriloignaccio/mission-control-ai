@@ -1,0 +1,124 @@
+=======================================================
+MISSION CONTROL AI
+=======================================================
+Missão: Artemis II
+Equipe: Equipe Zeus
+Quantidade de ciclos analisados: 7
+
+CICLO 1
+-------------------------------------------------------
+Temperatura: 23°C | NORMAL | Temperatura estável
+Comunicação: 94% | NORMAL | Comunicação estável
+Bateria: 90% | NORMAL | Energia estável
+Oxigênio: 98% | NORMAL | Oxigênio adequado
+Estabilidade: 95% | NORMAL | Estabilidade adequada
+
+Pontuação de risco do ciclo: 0
+Classificação do ciclo: MISSÃO ESTÁVEL
+Recomendação: Manter operação normal e continuar monitoramento.
+
+CICLO 2
+-------------------------------------------------------
+Temperatura: 26°C | NORMAL | Temperatura estável
+Comunicação: 85% | NORMAL | Comunicação estável
+Bateria: 76% | NORMAL | Energia estável
+Oxigênio: 95% | NORMAL | Oxigênio adequado
+Estabilidade: 88% | NORMAL | Estabilidade adequada
+
+Pontuação de risco do ciclo: 0
+Classificação do ciclo: MISSÃO ESTÁVEL
+Recomendação: Manter operação normal e continuar monitoramento.
+
+CICLO 3
+-------------------------------------------------------
+Temperatura: 32°C | ATENÇÃO | Temperatura elevada
+Comunicação: 58% | ATENÇÃO | Comunicação instável
+Bateria: 48% | ATENÇÃO | Bateria abaixo do recomendado
+Oxigênio: 90% | NORMAL | Oxigênio adequado
+Estabilidade: 68% | ATENÇÃO | Estabilidade reduzida
+
+Pontuação de risco do ciclo: 4
+Classificação do ciclo: MISSÃO EM ATENÇÃO
+Recomendação: Monitorar sistemas em atenção e preparar plano de contingência.
+
+CICLO 4
+-------------------------------------------------------
+Temperatura: 37°C | CRÍTICO | Risco de superaquecimento
+Comunicação: 45% | ATENÇÃO | Comunicação instável
+Bateria: 33% | ATENÇÃO | Bateria abaixo do recomendado
+Oxigênio: 86% | ATENÇÃO | Oxigênio abaixo do ideal
+Estabilidade: 58% | ATENÇÃO | Estabilidade reduzida
+
+Pontuação de risco do ciclo: 6
+Classificação do ciclo: MISSÃO CRÍTICA
+Recomendação: Verificar controle térmico da missão.
+
+CICLO 5
+-------------------------------------------------------
+Temperatura: 40°C | CRÍTICO | Risco de superaquecimento
+Comunicação: 25% | CRÍTICO | Comunicação em nível crítico
+Bateria: 16% | CRÍTICO | Bateria em nível crítico
+Oxigênio: 77% | CRÍTICO | Oxigênio em nível crítico
+Estabilidade: 38% | CRÍTICO | Estabilidade crítica
+
+Pontuação de risco do ciclo: 10
+Classificação do ciclo: MISSÃO CRÍTICA
+Recomendação: Ativar modo de segurança e priorizar suporte à vida, energia e comunicação.
+
+CICLO 6
+-------------------------------------------------------
+Temperatura: 30°C | NORMAL | Temperatura estável
+Comunicação: 52% | ATENÇÃO | Comunicação instável
+Bateria: 35% | ATENÇÃO | Bateria abaixo do recomendado
+Oxigênio: 88% | ATENÇÃO | Oxigênio abaixo do ideal
+Estabilidade: 62% | ATENÇÃO | Estabilidade reduzida
+
+Pontuação de risco do ciclo: 4
+Classificação do ciclo: MISSÃO EM ATENÇÃO
+Recomendação: Monitorar sistemas em atenção e preparar plano de contingência.
+
+CICLO 7
+-------------------------------------------------------
+Temperatura: 29°C | NORMAL | Temperatura estável
+Comunicação: 66% | NORMAL | Comunicação estável
+Bateria: 47% | ATENÇÃO | Bateria abaixo do recomendado
+Oxigênio: 91% | NORMAL | Oxigênio adequado
+Estabilidade: 72% | NORMAL | Estabilidade adequada
+
+Pontuação de risco do ciclo: 1
+Classificação do ciclo: MISSÃO ESTÁVEL
+Recomendação: Monitorar sistemas em atenção e preparar plano de contingência.
+
+=======================================================
+RELATÓRIO FINAL DA MISSÃO
+=======================================================
+Missão: Artemis II
+Equipe: Equipe Zeus
+
+Quantidade de ciclos analisados: 7
+
+Ciclo mais crítico: Ciclo 5
+Maior pontuação de risco: 10
+Risco médio da missão: 3.57
+Quantidade de ciclos críticos: 2
+
+Tendência da missão:
+A missão apresentou tendência de piora.
+
+Pontuação acumulada por área:
+- Temperatura interna: 5 pontos
+- Comunicação com a base: 5 pontos
+- Sistema de energia: 6 pontos
+- Suporte de oxigênio: 4 pontos
+- Estabilidade operacional: 5 pontos
+
+Área mais afetada:
+Sistema de energia
+
+Classificação final:
+MISSÃO EM ATENÇÃO
+
+Conclusão:
+A missão passou por instabilidade relevante e chegou a um ciclo crítico.
+Apesar da recuperação parcial no final, ainda há sistemas em atenção,
+então a equipe deve manter o plano de contingência ativo.
